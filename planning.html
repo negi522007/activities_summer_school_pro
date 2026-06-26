@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planning — Summer School Robotic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">Summer School Robotic</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="planning.html" class="active">Planning</a></li>
+            <li><a href="activites.html">Activités</a></li>
+            <li><a href="materiel.html">Matériel</a></li>
+            <li><a href="kit-ia.html">Kit IA</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <header class="hero" style="padding: 3rem 2rem 2rem;">
+        <div class="hero-content">
+            <h1>Planning des 2 jours</h1>
+            <p class="hero-subtitle">Structure détaillée de la Summer School Robotic</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <h2>Jour 1 — Découverte & Prise en main</h2>
+            <p class="lead" style="margin-bottom: 1.5rem;">Le premier jour est consacré à la découverte des outils et à la construction de la logique de programmation. Les deux groupes travaillent en parallèle avec des activités adaptées à leur niveau.</p>
+
+            <div class="table-container">
+                <table class="planning-table">
+                    <thead>
+                        <tr>
+                            <th>Horaire</th>
+                            <th>Groupe Junior (8-13 ans)</th>
+                            <th>Groupe Senior (13-18 ans)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-slot">08h30 - 09h00</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                Accueil, présentation de la Summer School, constitution des équipes
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">09h00 - 10h30</td>
+                            <td>
+                                <span class="group-tag tag-junior">JUNIOR</span>
+                                <strong>Code en bois : L'aventure du petit robot</strong><br>
+                                Découverte de la logique séquentielle à travers une histoire. Les enfants programment un parcours pour sauver un personnage.
+                            </td>
+                            <td>
+                                <span class="group-tag tag-senior">SENIOR</span>
+                                <strong>mBot : Premiers pas et calibration</strong><br>
+                                Prise en main du robot, tests des capteurs, premiers programmes de déplacement.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">10h30 - 10h45</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                Pause goûter
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">10h45 - 12h15</td>
+                            <td>
+                                <span class="group-tag tag-junior">JUNIOR</span>
+                                <strong>mBot : Le robot messager</strong><br>
+                                Programmation du robot pour suivre un parcours et "livrer un colis" (objet léger). Contexte : livraison dans un village.
+                            </td>
+                            <td>
+                                <span class="group-tag tag-senior">SENIOR</span>
+                                <strong>Code en bois : Création de défis</strong><br>
+                                Les seniors conçoivent des parcours et des défis en code en bois pour les juniors du jour 2.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">12h15 - 13h30</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                Pause déjeuner
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">13h30 - 15h00</td>
+                            <td>
+                                <span class="group-tag tag-junior">JUNIOR</span>
+                                <strong>mBot : Le robot pompier</strong><br>
+                                Le robot détecte une "flamme" (source lumineuse) et doit s'y rendre pour l'éteindre. Contexte : mission de secours.
+                            </td>
+                            <td>
+                                <span class="group-tag tag-senior">SENIOR</span>
+                                <strong>mBot : Voiture autonome</strong><br>
+                                Programmation d'un évitement d'obstacles avec capteur ultrason. Le robot doit naviguer seul dans un circuit.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">15h00 - 15h15</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                Pause
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">15h15 - 16h30</td>
+                            <td>
+                                <span class="group-tag tag-junior">JUNIOR</span>
+                                <strong>Code en bois : Jeu de société codé</strong><br>
+                                Création d'un mini jeu de plateau avec règles codées en blocs bois. Test en groupe.
+                            </td>
+                            <td>
+                                <span class="group-tag tag-senior">SENIOR</span>
+                                <strong>Kit IA : Découverte (module 1)</strong><br>
+                                Introduction à l'IA : "L'IA se trompe !" — analyse d'exemples d'erreurs pour comprendre les limites.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">16h30 - 17h00</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                Bilan de la journée, carnet de bord, préparation du jour 2
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Jour 2 — Défis & Création</h2>
+            <p class="lead" style="margin-bottom: 1.5rem;">Le deuxième jour est consacré aux projets guidés et au défi final. Les seniors créent des défis pour les juniors, favorisant la pédagogie par les pairs.</p>
+
+            <div class="table-container">
+                <table class="planning-table">
+                    <thead>
+                        <tr>
+                            <th>Horaire</th>
+                            <th>Groupe Junior (8-13 ans)</th>
+                            <th>Groupe Senior (13-18 ans)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-slot">08h30 - 09h00</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                Accueil, récapitulatif du jour 1, présentation des défis du jour 2
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">09h00 - 10h30</td>
+                            <td>
+                                <span class="group-tag tag-junior">JUNIOR</span>
+                                <strong>Défi code en bois des seniors</strong><br>
+                                Les juniors relèvent les défis créés par les seniors la veille. Résolution en équipe.
+                            </td>
+                            <td>
+                                <span class="group-tag tag-senior">SENIOR</span>
+                                <strong>mBot : Mini sumo</strong><br>
+                                Préparation des robots pour le tournoi sumo. Ajustements mécaniques et programmation.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">10h30 - 10h45</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                Pause goûter
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">10h45 - 12h15</td>
+                            <td>
+                                <span class="group-tag tag-junior">JUNIOR</span>
+                                <strong>mBot : Suivi de ligne avec histoire</strong><br>
+                                Le robot joue un personnage dans une histoire (ex: livrer un message secret). Parcours avec lignes noires.
+                            </td>
+                            <td>
+                                <span class="group-tag tag-senior">SENIOR</span>
+                                <strong>Kit IA : Découverte (module 2)</strong><br>
+                                Exploration des biais dans les données. Comment une IA peut être injuste et comment y remédier.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">12h15 - 13h30</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                Pause déjeuner
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">13h30 - 15h00</td>
+                            <td>
+                                <span class="group-tag tag-junior">JUNIOR</span>
+                                <strong>Kit IA : Découverte (module junior)</strong><br>
+                                Trier des images à la main pour comprendre comment une IA apprend. Jeu de classification.
+                            </td>
+                            <td>
+                                <span class="group-tag tag-senior">SENIOR</span>
+                                <strong>Projet IA utile</strong><br>
+                                Concevoir une IA qui résoudrait un problème de leur école ou ville. Présentation orale en préparation.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">15h00 - 15h15</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                Pause
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">15h15 - 16h30</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                <strong>Défi final inter-groupes</strong><br>
+                                Tournoi sumo (seniors), présentation des projets IA, showcase des créations code en bois. Les juniors assistent et votent.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot">16h30 - 17h00</td>
+                            <td colspan="2" style="text-align: center;">
+                                <span class="group-tag tag-all">TOUS</span>
+                                <strong>Cérémonie de clôture</strong><br>
+                                Remise des diplômes, photos de groupe, retour d'expérience
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Notes logistiques</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>🔄 Rotation des groupes</h3>
+                    <p>Les deux groupes travaillent en parallèle dans des espaces distincts (ou à des moments différents si l'espace est partagé). Chaque groupe dispose d'un animateur référent et d'un animateur assistant.</p>
+                </div>
+                <div class="card">
+                    <h3>📋 Matériel partagé</h3>
+                    <p>Les mBots sont partagés entre les deux groupes selon les créneaux. Le code en bois est utilisé par les deux groupes à des moments différents. Le kit IA est principalement dédié au groupe senior avec un module adapté pour les juniors.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Summer School Robotic — Proposition d'activités 2026</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit IA — Summer School Robotic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">Summer School Robotic</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="planning.html">Planning</a></li>
+            <li><a href="activites.html">Activités</a></li>
+            <li><a href="materiel.html">Matériel</a></li>
+            <li><a href="kit-ia.html" class="active">Kit IA</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <header class="hero" style="padding: 3rem 2rem 2rem;">
+        <div class="hero-content">
+            <h1>Kit Data Science / IA</h1>
+            <p class="hero-subtitle">Module découverte intelligence artificielle</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <div class="warning-box">
+                <div class="icon">⚠️</div>
+                <h3>Propositions préliminaires</h3>
+                <p>Les activités présentées ci-dessous ont été conçues <strong>sans connaissance préalable du kit Data Science / IA</strong> qui sera utilisé. Elles constituent des pistes pédagogiques génériques qui seront <strong>adaptées et affinées</strong> dès réception et prise en main du matériel. Le contenu final pourra différer significativement selon les capacités réelles du kit.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🎯 Objectifs du module IA</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>🧒 Groupe Junior (8-13 ans)</h3>
+                    <ul>
+                        <li>Démystifier l'intelligence artificielle (ce n'est pas de la magie)</li>
+                        <li>Comprendre que l'IA "apprend" à partir d'exemples</li>
+                        <li>Découvrir les limites de l'IA (elle peut se tromper)</li>
+                        <li>Introduire la notion de données (images, textes, nombres)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>🧑 Groupe Senior (13-18 ans)</h3>
+                    <ul>
+                        <li>Comprendre le cycle d'apprentissage d'une IA (données → entraînement → modèle → prédiction)</li>
+                        <li>Identifier les biais dans les données et leurs conséquences</li>
+                        <li>Expérimenter un mini entraînement de modèle</li>
+                        <li>Imaginer des applications concrètes de l'IA</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>💡 Propositions d'activités</h2>
+
+            <div class="idea-card">
+                <div class="age-label">🧒 Groupe Junior — 8-13 ans</div>
+                <h4>Activité 1 : "L'IA se trompe !"</h4>
+                <p><strong>Durée :</strong> 45 min | <strong>Format :</strong> Débat + jeu</p>
+                <p><strong>Concept :</strong> L'animateur présente des images où une IA de reconnaissance a fait des erreurs amusantes (un chien identifié comme un muffin, une banane comme un oiseau). Les enfants doivent deviner ce que l'IA a "vu" et comprendre pourquoi elle s'est trompée. Discussion : l'IA n'a pas d'yeux comme nous, elle compare avec des exemples qu'on lui a montrés.</p>
+                <p><strong>Matériel générique :</strong> Projecteur, images imprimées, fiches de vote.</p>
+                <p><strong>Adaptation selon kit :</strong> Si le kit permet la reconnaissance d'images, les enfants pourront tester eux-mêmes avec des objets du quotidien.</p>
+            </div>
+
+            <div class="idea-card">
+                <div class="age-label">🧒 Groupe Junior — 8-13 ans</div>
+                <h4>Activité 2 : "Entraîne l'IA !"</h4>
+                <p><strong>Durée :</strong> 60 min | <strong>Format :</strong> Jeu de tri manuel</p>
+                <p><strong>Concept :</strong> Les enfants reçoivent un grand tas d'images mélangées (animaux, fruits, véhicules). Ils doivent les trier en catégories en expliquant leur choix. Puis l'animateur explique : "L'IA fait exactement ça, mais avec des millions d'images". Si le kit le permet, les enfants pourront voir un modèle s'entraîner en temps réel avec leurs propres triages.</p>
+                <p><strong>Matériel générique :</strong> Cartes images (3 jeux de 30 cartes), boîtes de tri, étiquettes.</p>
+                <p><strong>Adaptation selon kit :</strong> Si le kit inclut un outil de classification visuelle, les enfants pourront entraîner leur propre modèle avec les cartes.</p>
+            </div>
+
+            <div class="idea-card">
+                <div class="age-label">🧑 Groupe Senior — 13-18 ans</div>
+                <h4>Activité 3 : "Biais dans les données"</h4>
+                <p><strong>Durée :</strong> 60 min | <strong>Format :</strong> Atelier + discussion</p>
+                <p><strong>Concept :</strong> Les adolescents reçoivent un jeu de données déséquilibré (ex: 80% de chats, 20% de chiens) et doivent entraîner un modèle de classification. Résultat : le modèle est très bon pour reconnaître les chats mais mauvais pour les chiens. Discussion : pourquoi ? Comment corriger ? Introduction aux biais de représentation et aux conséquences éthiques.</p>
+                <p><strong>Matériel générique :</strong> Jeux de données imprimés, feuilles de calcul, supports de discussion.</p>
+                <p><strong>Adaptation selon kit :</strong> Si le kit permet l'entraînement de modèles, les seniors pourront expérimenter avec différents jeux de données et observer les résultats.</p>
+            </div>
+
+            <div class="idea-card">
+                <div class="age-label">🧑 Groupe Senior — 13-18 ans</div>
+                <h4>Activité 4 : "Projet IA utile"</h4>
+                <p><strong>Durée :</strong> 75 min | <strong>Format :</strong> Design thinking + pitch</p>
+                <p><strong>Concept :</strong> Les équipes imaginent une IA qui résoudrait un problème concret de leur école, quartier ou ville. Ils doivent définir : le problème, les données nécessaires, le fonctionnement, les risques (biais, vie privée). Présentation orale de 3 min devant les autres groupes. Pas de programmation requise — c'est un exercice de conception et d'éthique.</p>
+                <p><strong>Matériel générique :</strong> Feuilles A3, marqueurs, post-its, grille d'évaluation.</p>
+                <p><strong>Adaptation selon kit :</strong> Si le kit permet la création de modèles simples, les équipes pourront prototyper une version basique de leur idée.</p>
+            </div>
+
+            <div class="idea-card">
+                <div class="age-label">🧑 Groupe Senior — 13-18 ans</div>
+                <h4>Activité 5 : "Mini entraînement de modèle"</h4>
+                <p><strong>Durée :</strong> 60 min | <strong>Format :</strong> Atelier technique</p>
+                <p><strong>Concept :</strong> Les seniors expérimentent le cycle complet d'apprentissage : collecte de données (photos de formes ou couleurs), entraînement d'un modèle simple, test avec de nouvelles données, analyse des erreurs. Comprendre que plus on donne d'exemples variés, plus le modèle est précis.</p>
+                <p><strong>Matériel générique :</strong> Webcam ou appareil photo, objets de formes/couleurs variées, feuilles de suivi.</p>
+                <p><strong>Adaptation selon kit :</strong> Cette activité dépend entièrement des capacités du kit. Si le kit inclut une interface d'entraînement visuel, elle sera pleinement réalisable. Sinon, elle sera remplacée par une démonstration pré-enregistrée.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>📋 Récapitulatif des adaptations possibles</h2>
+            <div class="table-container">
+                <table class="planning-table">
+                    <thead>
+                        <tr>
+                            <th>Si le kit permet...</th>
+                            <th>Activités réalisables</th>
+                            <th>Si le kit ne le permet pas...</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Reconnaissance d'images</td>
+                            <td>"L'IA se trompe" en interactif, tests avec objets réels</td>
+                            <td>Version statique avec images préparées</td>
+                        </tr>
+                        <tr>
+                            <td>Entraînement de modèle</td>
+                            <td>"Entraîne l'IA", "Mini entraînement", "Biais dans les données"</td>
+                            <td>Simulations papier + démonstrations vidéo</td>
+                        </tr>
+                        <tr>
+                            <td>Classification de texte</td>
+                            <td>Extension de "Entraîne l'IA" avec messages/tweets</td>
+                            <td>Tri manuel de cartes avec textes</td>
+                        </tr>
+                        <tr>
+                            <td>Visualisation de données</td>
+                            <td>"Biais dans les données" avec graphiques interactifs</td>
+                            <td>Graphiques papier + discussion</td>
+                        </tr>
+                        <tr>
+                            <td>Capteurs physiques</td>
+                            <td>Connexion avec les mBots (IA + robotique)</td>
+                            <td>Activités IA indépendantes du mBot</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🔄 Prochaines étapes</h2>
+            <div class="highlight-box">
+                <p><strong>Dès réception du kit :</strong></p>
+                <ol>
+                    <li>Tester les fonctionnalités réelles du kit (30 min)</li>
+                    <li>Adapter les activités proposées selon les capacités du matériel</li>
+                    <li>Créer les fiches techniques détaillées pour les animateurs</li>
+                    <li>Préparer les jeux de données et supports adaptés</li>
+                    <li>Mettre à jour cette page du site</li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Summer School Robotic — Proposition d'activités 2026</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

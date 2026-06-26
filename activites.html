@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activités — Summer School Robotic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">Summer School Robotic</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="planning.html">Planning</a></li>
+            <li><a href="activites.html" class="active">Activités</a></li>
+            <li><a href="materiel.html">Matériel</a></li>
+            <li><a href="kit-ia.html">Kit IA</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <header class="hero" style="padding: 3rem 2rem 2rem;">
+        <div class="hero-content">
+            <h1>Fiches Activités</h1>
+            <p class="hero-subtitle">Description détaillée de chaque projet avec contexte, objectifs et déroulement</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================== MBOT ==================== -->
+        <section class="section" id="mbot">
+            <h2>🤖 mBot — Activités</h2>
+
+            <!-- ACTIVITÉ 1 -->
+            <div class="card activity-card">
+                <div class="activity-header">
+                    <h3 class="activity-title">Le robot messager</h3>
+                    <div class="activity-meta">
+                        <span class="meta-tag">🧒 8-13 ans</span>
+                        <span class="meta-tag">⏱️ 90 min</span>
+                        <span class="meta-tag">👥 4-5 pers/équipe</span>
+                        <span class="meta-tag">📅 Jour 1 — Matin</span>
+                    </div>
+                </div>
+
+                <div class="story-box">
+                    <h4>🎭 Contexte / Histoire</h4>
+                    <p>Le village de Roboville a besoin de vous ! Le facteur robot est en panne et personne ne peut livrer les colis urgents. Votre équipe doit programmer un nouveau robot messager capable de suivre un parcours sécurisé pour livrer un colis précieux (un petit objet léger) du bureau de poste à la maison du maire. Attention aux détours et aux obstacles !</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🎯 Objectifs pédagogiques</h4>
+                    <ul>
+                        <li>Maîtriser les déplacements de base du mBot (avancer, reculer, tourner)</li>
+                        <li>Comprendre la notion de séquence d'instructions</li>
+                        <li>Introduire les capteurs de distance (évitement simple)</li>
+                        <li>Travailler en équipe avec des rôles définis</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>📝 Déroulement</h4>
+                    <p><strong>Phase 1 — Découverte (20 min) :</strong> Prise en main du robot, test des mouvements de base via Scratch. Chaque enfant teste individuellement.</p>
+                    <p><strong>Phase 2 — Programmation (40 min) :</strong> En équipe, les enfants construisent le parcours sur papier puis le traduisent en programme. Le "chef d'équipe" valide le code, le "programmeur" l'écrit, le "testeur" vérifie sur le robot.</p>
+                    <p><strong>Phase 3 — Mission (25 min) :</strong> Chaque équipe fait rouler son robot sur le parcours réel. Le colis doit rester sur le robot. Plusieurs essais autorisés.</p>
+                    <p><strong>Phase 4 — Débriefing (5 min) :</strong> Qu'est-ce qui a fonctionné ? Qu'est-ce qui était difficile ? Partage entre équipes.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🛠️ Matériel nécessaire</h4>
+                    <ul>
+                        <li>1 mBot par équipe (4-5 enfants)</li>
+                        <li>1 ordinateur/tablette avec mBlock par équipe</li>
+                        <li>Petits objets légers pour le "colis" (bouchons, petites boîtes)</li>
+                        <li>Ruban adhésif pour marquer le parcours au sol</li>
+                        <li>Cartes de rôles (chef d'équipe, programmeur, testeur, observateur)</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>⚠️ Contraintes & adaptations</h4>
+                    <p>Le mBot n'a pas de bras mécanique. Le "colis" doit être posé sur le robot et maintenu par un élastique ou un petit plateau collé. Si le colis tombe, la mission est "partiellement réussie". Prévoir des parcours de difficulté croissante (3 niveaux).</p>
+                </div>
+            </div>
+
+            <!-- ACTIVITÉ 2 -->
+            <div class="card activity-card">
+                <div class="activity-header">
+                    <h3 class="activity-title">Le robot pompier</h3>
+                    <div class="activity-meta">
+                        <span class="meta-tag">🧒 8-13 ans</span>
+                        <span class="meta-tag">⏱️ 90 min</span>
+                        <span class="meta-tag">👥 4-5 pers/équipe</span>
+                        <span class="meta-tag">📅 Jour 1 — Après-midi</span>
+                    </div>
+                </div>
+
+                <div class="story-box">
+                    <h4>🎭 Contexte / Histoire</h4>
+                    <p>Un incendie a éclaté dans l'entrepôt de Roboville ! Les pompiers humains ne peuvent pas entrer à cause des fumées. Heureusement, le robot pompier spécialisé peut détecter les flammes (sources de lumière) et s'y rendre pour les éteindre. Votre mission : programmer le robot pour qu'il trouve la flamme et s'arrête dessus pour l'éteindre. Plus vite vous agissez, plus vous sauvez d'entrepôts !</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🎯 Objectifs pédagogiques</h4>
+                    <ul>
+                        <li>Découvrir le capteur de lumière du mBot</li>
+                        <li>Introduire les conditions (si... alors...)</li>
+                        <li>Comprendre la notion de seuil (valeur limite)</li>
+                        <li>Développer la logique de recherche (parcours méthodique)</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>📝 Déroulement</h4>
+                    <p><strong>Phase 1 — Calibration (15 min) :</strong> Les enfants testent le capteur de lumière sous différentes conditions (lumière vive, faible, éteinte) pour comprendre les valeurs renvoyées.</p>
+                    <p><strong>Phase 2 — Algorithme (30 min) :</strong> En équipe, les enfants dessinent l'algorithme sur papier. Comment le robot peut-il "chercher" la lumière ? (spirale, zigzag, suivi de gradient). Chaque équipe choisit sa stratégie.</p>
+                    <p><strong>Phase 3 — Programmation & test (35 min) :</strong> Traduction en Scratch. Tests sur le terrain avec une lampe comme "flamme". Ajustements du seuil de détection.</p>
+                    <p><strong>Phase 4 — Compétition (10 min) :</strong> Chaque équipe lance son robot. Le plus rapide à trouver et éteindre la flamme gagne.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🛠️ Matériel nécessaire</h4>
+                    <ul>
+                        <li>1 mBot par équipe</li>
+                        <li>1 ordinateur/tablette avec mBlock par équipe</li>
+                        <li>Lampes de bureau ou lampes torches comme "flammes"</li>
+                        <li>Carton pour construire des "murs" de l'entrepôt</li>
+                        <li>Chronomètre pour la compétition</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>⚠️ Contraintes & adaptations</h4>
+                    <p>Le capteur de lumière du mBot est sensible à la lumière ambiante. Fermer les rideaux ou travailler dans une salle peu éclairée. Prévoir plusieurs lampes à intensités différentes pour varier la difficulté. Si le capteur de lumière pose problème, remplacer par le capteur de couleur (flamme = rouge/orange).</p>
+                </div>
+            </div>
+
+            <!-- ACTIVITÉ 3 -->
+            <div class="card activity-card">
+                <div class="activity-header">
+                    <h3 class="activity-title">Voiture autonome</h3>
+                    <div class="activity-meta">
+                        <span class="meta-tag">🧑 13-18 ans</span>
+                        <span class="meta-tag">⏱️ 90 min</span>
+                        <span class="meta-tag">👥 3-4 pers/équipe</span>
+                        <span class="meta-tag">📅 Jour 1 — Après-midi</span>
+                    </div>
+                </div>
+
+                <div class="story-box">
+                    <h4>🎭 Contexte / Histoire</h4>
+                    <p>Vous êtes les ingénieurs d'une startup de voitures autonomes. Votre prototype doit naviguer seul dans la ville de Robopolis sans heurter les obstacles (poteaux, piétons, autres voitures). Le capteur ultrason est votre "radar". Vous avez un budget limité : chaque collision coûte 10 000€. Objectif : traverser la ville avec le moins de collisions possible.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🎯 Objectifs pédagogiques</h4>
+                    <ul>
+                        <li>Maîtriser le capteur ultrason (distance, angle)</li>
+                        <li>Programmer une boucle conditionnelle (tant que...)</li>
+                        <li>Comprendre la logique d'évitement (décision en temps réel)</li>
+                        <li>Introduire les concepts de coût et d'optimisation</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>📝 Déroulement</h4>
+                    <p><strong>Phase 1 — Analyse (15 min) :</strong> Étude du capteur ultrason. Mesure de distances précises. Discussion : comment une voiture autonome "voit" ?</p>
+                    <p><strong>Phase 2 — Conception (25 min) :</strong> En équipe, conception de l'algorithme d'évitement. Plusieurs approches possibles : arrêt complet, contournement, recul + rotation. Les équipes choisissent leur stratégie et la justifient.</p>
+                    <p><strong>Phase 3 — Programmation (35 min) :</strong> Codage en Scratch ou Arduino selon le niveau. Tests itératifs. Un "client" (animateur) évalue chaque essai.</p>
+                    <p><strong>Phase 4 — Certification (15 min) :</strong> Test final sur le circuit complet. Chaque collision est notée. L'équipe avec le moins de collisions et le meilleur temps reçoit le "certificat d'homologation".</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🛠️ Matériel nécessaire</li>
+                    <ul>
+                        <li>1 mBot par équipe</li>
+                        <li>1 ordinateur avec mBlock par équipe</li>
+                        <li>Obstacles divers (bouteilles, boîtes, rouleaux)</li>
+                        <li>Ruban pour le circuit</li>
+                        <li>Feuille de score pour les collisions</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>⚠️ Contraintes & adaptations</h4>
+                    <p>Le capteur ultrason du mBot a une portée limitée (2-400 cm) et peut être perturbé par des surfaces molles ou inclinées. Utiliser des obstacles rigides et perpendiculaires. Pour les débutants, proposer un algorithme de base (avancer, si obstacle à moins de 20cm alors tourner) à compléter. Pour les avancés, ajouter la gestion des angles et des priorités de direction.</p>
+                </div>
+            </div>
+
+            <!-- ACTIVITÉ 4 -->
+            <div class="card activity-card">
+                <div class="activity-header">
+                    <h3 class="activity-title">Mini sumo robot</h3>
+                    <div class="activity-meta">
+                        <span class="meta-tag">🧑 13-18 ans</span>
+                        <span class="meta-tag">⏱️ 90 min</span>
+                        <span class="meta-tag">👥 2 pers/équipe</span>
+                        <span class="meta-tag">📅 Jour 2 — Matin</span>
+                    </div>
+                </div>
+
+                <div class="story-box">
+                    <h4>🎭 Contexte / Histoire</h4>
+                    <p>Bienvenue dans l'arène de RoboSumo ! Deux robots s'affrontent dans un cercle. Le but : pousser l'adversaire hors de l'arène. Vous êtes l'équipe de mécaniciens-programmeurs d'un robot de combat. Vous devez optimiser à la fois le programme (stratégie) et la mécanique (adhérence, poids) pour remporter le tournoi.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🎯 Objectifs pédagogiques</h4>
+                    <ul>
+                        <li>Comprendre la boucle infinie (le robot doit agir en continu)</li>
+                        <li>Optimiser un programme (vitesse vs précision)</li>
+                        <li>Découvrir l'interaction physique (adhérence, centre de gravité)</li>
+                        <li>Expérimenter le test itératif (test → ajustement → retest)</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>📝 Déroulement</h4>
+                    <p><strong>Phase 1 — Règles & analyse (15 min) :</strong> Présentation des règles du sumo. Analyse des stratégies possibles : attaque frontale, esquive, attaque latérale. Discussion sur l'adhérence (caoutchouc, poids).</p>
+                    <p><strong>Phase 2 — Modification physique (20 min) :</strong> Les équipes modifient leur robot pour améliorer ses performances : ajout de bandes de caoutchouc sur les roues, ajout de poids (pièces LEGO), création d'une "lame" frontale avec du carton.</p>
+                    <p><strong>Phase 3 — Programmation (30 min) :</strong> Stratégie de détection et d'attaque. Le robot doit chercher l'adversaire (capteur ultrason) et charger. Gestion de la bordure (capteur de ligne pour ne pas sortir).</p>
+                    <p><strong>Phase 4 — Tournoi (25 min) :</strong> Matchs en élimination directe. Les autres équipes observent et notent les stratégies gagnantes. Finale et remise du prix.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🛠️ Matériel nécessaire</h4>
+                    <ul>
+                        <li>1 mBot par équipe (2 personnes)</li>
+                        <li>1 ordinateur avec mBlock par équipe</li>
+                        <li>Arène : cercle de 1m de diamètre en carton noir avec bordure blanche</li>
+                        <li>Bandes de caoutchouc, élastiques, pièces LEGO pour lester</li>
+                        <li>Carton pour créer des lames frontales</li>
+                        <li>Tableau de tournoi</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>⚠️ Contraintes & adaptations</h4>
+                    <p>Le mBot de base n'est pas conçu pour le sumo. Les modifications physiques sont essentielles mais doivent rester simples (5-10 min max). Si le capteur de ligne n'est pas fiable pour détecter la bordure, utiliser uniquement le capteur ultrason pour détecter l'adversaire et programmer un recul automatique après 3 secondes d'avance. Alternative : arène avec mur invisible (bordure haute) pour éviter la détection de ligne.</p>
+                </div>
+            </div>
+
+            <!-- ACTIVITÉ 5 -->
+            <div class="card activity-card">
+                <div class="activity-header">
+                    <h3 class="activity-title">Suivi de ligne avec histoire</h3>
+                    <div class="activity-meta">
+                        <span class="meta-tag">🧒 8-13 ans</span>
+                        <span class="meta-tag">⏱️ 90 min</span>
+                        <span class="meta-tag">👥 4-5 pers/équipe</span>
+                        <span class="meta-tag">📅 Jour 2 — Matin</span>
+                    </div>
+                </div>
+
+                <div class="story-box">
+                    <h4>🎭 Contexte / Histoire</h4>
+                    <p>Le robot explorateur doit traverser la jungle de Robovia pour livrer un message secret au chef du village. Le seul chemin sûr est la piste noire qui traverse la forêt. Si le robot sort de la piste, il se perd dans la jungle ! Heureusement, il a des capteurs spéciaux qui "voient" la ligne noire. À vous de programmer ses yeux pour qu'il ne dévie jamais.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🎯 Objectifs pédagogiques</h4>
+                    <ul>
+                        <li>Découvrir le capteur de suivi de ligne du mBot</li>
+                        <li>Comprendre la boucle (répéter indéfiniment)</li>
+                        <li>Introduire la notion de condition double (si gauche noir alors... si droite noir alors...)</li>
+                        <li>Associer programmation et narration</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>📝 Déroulement</h4>
+                    <p><strong>Phase 1 — Histoire & découverte (15 min) :</strong> L'animateur raconte l'histoire. Les enfants testent le capteur de ligne sur un morceau de ruban adhésif noir. Ils observent les valeurs (noir vs blanc).</p>
+                    <p><strong>Phase 2 — Programmation guidée (30 min) :</strong> L'animateur propose un algorithme de base à compléter. Les enfants le traduisent en Scratch. Tests sur un parcours simple (ligne droite + 1 virage).</p>
+                    <p><strong>Phase 3 — Aventure (30 min) :</strong> Parcours complexe avec histoire : "Vous arrivez au pont" (ligne étroite), "Attention au crocodile" (obstacle à contourner), "La grotte" (tunnel). Le robot doit suivre la ligne du début à la fin.</p>
+                    <p><strong>Phase 4 — Création (15 min) :</strong> Les enfants dessinent leur propre "carte de la jungle" avec une ligne noire et des éléments d'histoire. Échange entre équipes pour tester.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🛠️ Matériel nécessaire</h4>
+                    <ul>
+                        <li>1 mBot par équipe</li>
+                        <li>1 ordinateur/tablette avec mBlock par équipe</li>
+                        <li>Ruban adhésif noir large (5cm) pour les lignes</li>
+                        <li>Carton pour les tunnels, ponts, obstacles</li>
+                        <li>Feuilles A3 pour les cartes dessinées</li>
+                        <li>Marqueurs de couleur</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>⚠️ Contraintes & adaptations</h4>
+                    <p>Le capteur de ligne du mBot fonctionne mieux sur des surfaces mates (pas brillantes). Éviter le parquet verni. La largeur de la ligne doit être d'au moins 3cm. Si le robot a du mal à tourner, ajuster la vitesse (plus lent = plus précis). Pour les débutants, proposer un programme pré-rempli à 50% à compléter.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CODE EN BOIS ==================== -->
+        <section class="section" id="code-bois">
+            <h2>🪵 Code en bois — Activités</h2>
+
+            <!-- ACTIVITÉ 6 -->
+            <div class="card activity-card">
+                <div class="activity-header">
+                    <h3 class="activity-title">L'aventure du petit robot</h3>
+                    <div class="activity-meta">
+                        <span class="meta-tag">🧒 8-13 ans</span>
+                        <span class="meta-tag">⏱️ 90 min</span>
+                        <span class="meta-tag">👥 4-5 pers/équipe</span>
+                        <span class="meta-tag">📅 Jour 1 — Matin</span>
+                    </div>
+                </div>
+
+                <div class="story-box">
+                    <h4>🎭 Contexte / Histoire</h4>
+                    <p>Petit Robot est perdu dans le labyrinthe de Boisville ! Pour rentrer chez lui, il doit suivre un chemin précis : avancer, tourner à gauche, avancer encore... Mais Petit Robot ne comprend que le langage des blocs. Votre équipe doit assembler les blocs de bois dans le bon ordre pour créer le programme qui le ramènera à sa maison. Attention aux pièges du labyrinthe !</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🎯 Objectifs pédagogiques</h4>
+                    <ul>
+                        <li>Comprendre la notion de séquence (ordre des instructions)</li>
+                        <li>Associer un symbole physique à une action</li>
+                        <li>Développer la lecture d'un algorithme (de haut en bas)</li>
+                        <li>Travailler la communication dans l'équipe</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>📝 Déroulement</h4>
+                    <p><strong>Phase 1 — Découverte des blocs (15 min) :</strong> Chaque équipe reçoit un set de blocs. Les enfants associent chaque bloc à son action (avancer, tourner gauche, tourner droite, reculer, sauter). Tests physiques : un enfant joue le robot et exécute les actions des blocs posés par un autre.</p>
+                    <p><strong>Phase 2 — Parcours guidé (25 min) :</strong> L'animateur présente un parcours simple sur une grille. Les équipes doivent choisir les bons blocs et les ordonner. Un "robot humain" (un enfant) exécute le programme. Vérification collective.</p>
+                    <p><strong>Phase 3 — Défi labyrinthe (35 min) :</strong> Parcours plus complexe avec obstacles. Les équipes programment en autonomie. Plusieurs essais autorisés. Débogage collectif : quand le robot se trompe, l'équipe doit trouver quel bloc est mal placé.</p>
+                    <p><strong>Phase 4 — Création (15 min) :</strong> Chaque équipe dessine son propre labyrinthe et écrit le programme en blocs correspondant. Échange avec une autre équipe qui doit résoudre le défi.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🛠️ Matériel nécessaire</h4>
+                    <ul>
+                        <li>Set de blocs de code en bois par équipe (20-30 blocs)</li>
+                        <li>Grilles de parcours imprimées (A3) ou dessinées au sol</li>
+                        <li>Pions ou petits robots jouets pour représenter Petit Robot</li>
+                        <li>Feuilles de brouillon pour tester les séquences</li>
+                        <li>Autocollants pour nommer les blocs si nécessaire</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>⚠️ Contraintes & adaptations</h4>
+                    <p>Les blocs doivent être suffisamment grands et lisibles. Si les blocs n'ont pas de symboles gravés, utiliser des autocollants. Prévoir des parcours de 3 niveaux de difficulté. Pour les plus jeunes (8-9 ans), proposer des parcours avec moins de virages. Pour les plus grands (12-13 ans), ajouter des blocs conditionnels (si obstacle alors...).</p>
+                </div>
+            </div>
+
+            <!-- ACTIVITÉ 7 -->
+            <div class="card activity-card">
+                <div class="activity-header">
+                    <h3 class="activity-title">Jeu de société codé</h3>
+                    <div class="activity-meta">
+                        <span class="meta-tag">🧒 8-13 ans</span>
+                        <span class="meta-tag">⏱️ 75 min</span>
+                        <span class="meta-tag">👥 4-5 pers/équipe</span>
+                        <span class="meta-tag">📅 Jour 1 — Après-midi</span>
+                    </div>
+                </div>
+
+                <div class="story-box">
+                    <h4>🎭 Contexte / Histoire</h4>
+                    <p>Vous êtes les créateurs de la nouvelle star des jeux de société ! Dans "RoboRush", les joueurs programment leurs robots pour traverser le plateau le plus vite possible. Mais attention : il y a des cases pièges, des raccourcis secrets et des bonus à collecter. Votre équipe doit concevoir les règles du jeu ET programmer le déplacement du robot avec les blocs de bois.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🎯 Objectifs pédagogiques</h4>
+                    <ul>
+                        <li>Comprendre la notion de règles et de conditions dans un jeu</li>
+                        <li>Créer un algorithme complet avec début et fin</li>
+                        <li>Tester et ajuster des règles (itération)</li>
+                        <li>Développer la créativité et le design de jeu</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>📝 Déroulement</h4>
+                    <p><strong>Phase 1 — Inspiration (15 min) :</strong> Les enfants jouent à un jeu de plateau simple (ex: petits chevaux) pour identifier les mécanismes (déplacement, hasard, obstacles). Discussion : qu'est-ce qui rend un jeu fun ?</p>
+                    <p><strong>Phase 2 — Conception (30 min) :</strong> En équipe, les enfants dessinent un plateau de 20 cases avec : cases normales, cases pièges (reculer), cases bonus (avancer 2), cases défi (résoudre un mini code en bois). Ils écrivent les règles et créent le programme de déplacement du robot avec les blocs.</p>
+                    <p><strong>Phase 3 — Prototypage (20 min) :</strong> Les équipes assemblent leur plateau (carton, dessins) et testent leur jeu en interne. Ajustements des règles si nécessaire.</p>
+                    <p><strong>Phase 4 — Playtest (10 min) :</strong> Chaque équipe prête son jeu à une autre équipe qui le teste. Retour d'expérience rapide : qu'est-ce qui fonctionne ? Qu'est-ce qui est difficile ?</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🛠️ Matériel nécessaire</h4>
+                    <ul>
+                        <li>Set de blocs de code en bois par équipe</li>
+                        <li>Carton A2 pour les plateaux de jeu</li>
+                        <li>Marqueurs, crayons de couleur</li>
+                        <li>Dés ou roues de hasard (optionnel)</li>
+                        <li>Pions pour les robots</li>
+                        <li>Règles et ciseaux</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>⚠️ Contraintes & adaptations</h4>
+                    <p>Le temps de création peut être court. Prévoir des modèles de plateaux vierges et des symboles prédécoupés pour accélérer. L'objectif n'est pas un jeu parfait mais un prototype fonctionnel. Encourager la simplicité : 3 types de cases maximum. Si le temps est court, réduire à la conception du plateau + test sans blocs de bois (les blocs servent uniquement pour les cases défi).</p>
+                </div>
+            </div>
+
+            <!-- ACTIVITÉ 8 -->
+            <div class="card activity-card">
+                <div class="activity-header">
+                    <h3 class="activity-title">Création de défis pour les juniors</h3>
+                    <div class="activity-meta">
+                        <span class="meta-tag">🧑 13-18 ans</span>
+                        <span class="meta-tag">⏱️ 90 min</span>
+                        <span class="meta-tag">👥 3-4 pers/équipe</span>
+                        <span class="meta-tag">📅 Jour 1 — Matin</span>
+                    </div>
+                </div>
+
+                <div class="story-box">
+                    <h4>🎭 Contexte / Histoire</h4>
+                    <p>Vous êtes les grands frères et sœurs roboticiens de l'école. Les petits (8-13 ans) arrivent demain et vous devez leur préparer des défis de code en bois. Mais attention : ils ne sont pas encore experts ! Vous devez trouver le bon équilibre entre défi et accessibilité. Trop facile = ils s'ennuient. Trop difficile = ils abandonnent. Vous êtes les concepteurs de leur aventure.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🎯 Objectifs pédagogiques</h4>
+                    <ul>
+                        <li>Maîtriser la logique algorithmique pour la transmettre</li>
+                        <li>Comprendre la notion de niveau de difficulté progressif</li>
+                        <li>Développer la pédagogie par les pairs</li>
+                        <li>Apprendre à anticiper les erreurs des débutants</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>📝 Déroulement</h4>
+                    <p><strong>Phase 1 — Analyse (15 min) :</strong> Les seniors réfléchissent à ce qui était difficile quand ils ont découvert la programmation. Quelles sont les erreurs classiques ? (oublier une instruction, mauvais ordre, etc.)</p>
+                    <p><strong>Phase 2 — Conception (35 min) :</strong> Chaque équipe crée 3 défis de difficulté croissante :</p>
+                    <ul>
+                        <li><strong>Niveau 1 :</strong> Parcours simple, 3-4 blocs, solution unique</li>
+                        <li><strong>Niveau 2 :</strong> Parcours avec 1 obstacle, 5-6 blocs, 2 solutions possibles</li>
+                        <li><strong>Niveau 3 :</strong> Parcours avec piège, 7-8 blocs, solution unique mais contre-intuitive</li>
+                    </ul>
+                    <p>Pour chaque défi : le parcours dessiné, les blocs nécessaires, la solution, et un indice.</p>
+                    <p><strong>Phase 3 — Test interne (20 min) :</strong> Une équipe teste les défis d'une autre. Vérification : la solution est-elle correcte ? Le défi est-il trop facile/trop dur ?</p>
+                    <p><strong>Phase 4 — Finalisation (20 min) :</strong> Ajustements et préparation des fiches pour les juniors (parcours dessiné + consignes simples).</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🛠️ Matériel nécessaire</h4>
+                    <ul>
+                        <li>Set de blocs de code en bois par équipe</li>
+                        <li>Feuilles A4 pour les parcours et solutions</li>
+                        <li>Grilles de parcours (A3)</li>
+                        <li>Marqueurs de couleur</li>
+                        <li>Enveloppes pour ranger les défis par niveau</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>⚠️ Contraintes & adaptations</h4>
+                    <p>Les seniors peuvent sous-estimer la difficulté pour les juniors. L'animateur doit valider chaque défi avant le jour 2. Prévoir un défi "facile de secours" au cas où les créations des seniors seraient trop difficiles. Les seniors ne doivent pas donner la solution aux juniors le jour J — ils peuvent donner des indices seulement.</p>
+                </div>
+            </div>
+
+            <!-- ACTIVITÉ 9 -->
+            <div class="card activity-card">
+                <div class="activity-header">
+                    <h3 class="activity-title">Algorithme de tri</h3>
+                    <div class="activity-meta">
+                        <span class="meta-tag">🧑 13-18 ans</span>
+                        <span class="meta-tag">⏱️ 60 min</span>
+                        <span class="meta-tag">👥 3-4 pers/équipe</span>
+                        <span class="meta-tag">📅 Jour 2 — Matin (optionnel)</span>
+                    </div>
+                </div>
+
+                <div class="story-box">
+                    <h4>🎭 Contexte / Histoire</h4>
+                    <p>Vous travaillez dans l'entrepôt de RoboLogistics. Des milliers de colis arrivent en désordre et doivent être triés par taille pour être chargés dans les camions. Le robot trieur est en panne, mais vous avez les blocs de code en bois qui représentent ses instructions. Votre mission : recréer l'algorithme de tri pour que les colis soient rangés du plus petit au plus grand. C'est une course contre la montre !</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🎯 Objectifs pédagogiques</h4>
+                    <ul>
+                        <li>Découvrir les algorithmes de tri (tri à bulles, tri par insertion)</li>
+                        <li>Comprendre la notion de comparaison et d'échange</li>
+                        <li>Introduire la complexité algorithmique (pourquoi certains tris sont plus rapides)</li>
+                        <li>Traduire un algorithme abstrait en instructions physiques</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>📝 Déroulement</h4>
+                    <p><strong>Phase 1 — Le problème (10 min) :</strong> Les équipes reçoivent 8 cartes de tailles différentes en désordre. Mission : les trier du plus petit au plus grand. Chronométrage. Discussion : comment avez-vous fait ? Était-ce rapide ?</p>
+                    <p><strong>Phase 2 — Découverte du tri (20 min) :</strong> L'animateur explique le tri à bulles avec un exemple. Les équipes reproduisent le tri avec les cartes en suivant les étapes. Puis ils traduisent chaque étape en blocs de bois : "comparer 2 cartes", "échanger si nécessaire", "répéter jusqu'à ce que tout soit trié".</p>
+                    <p><strong>Phase 3 — Programmation (20 min) :</strong> Les équipes créent le programme complet en blocs de bois pour trier 5 cartes. Un "ordinateur humain" (un enfant) exécute le programme étape par étape. Débogage si le tri ne fonctionne pas.</p>
+                    <p><strong>Phase 4 — Optimisation (10 min) :</strong> Peut-on faire mieux ? Les équipes proposent des améliorations (arrêter si déjà trié, tri par insertion). Comparaison des performances.</p>
+                </div>
+
+                <div class="activity-section">
+                    <h4>🛠️ Matériel nécessaire</h4>
+                    <ul>
+                        <li>Set de blocs de code en bois par équipe</li>
+                        <li>Cartes de tailles différentes (8 par équipe) numérotées de 1 à 8</li>
+                        <li>Chronomètre</li>
+                        <li>Feuilles pour noter les étapes</li>
+                    </ul>
+                </div>
+
+                <div class="activity-section">
+                    <h4>⚠️ Contraintes & adaptations</h4>
+                    <p>Cette activité est conceptuelle et peut être difficile pour certains. Prévoir un support visuel (schéma du tri à bulles) et un accompagnement renforcé. Si le groupe est hétérogène, proposer le tri par insertion (plus intuitif) plutôt que le tri à bulles. L'activité peut être réduite à 30 min en se concentrant uniquement sur le tri manuel + explication sans blocs de bois.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Summer School Robotic — Proposition d'activités 2026</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

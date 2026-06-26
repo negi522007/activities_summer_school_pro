@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summer School Robotic — Proposition d'activités</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">Summer School Robotic</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Accueil</a></li>
+            <li><a href="planning.html">Planning</a></li>
+            <li><a href="activites.html">Activités</a></li>
+            <li><a href="materiel.html">Matériel</a></li>
+            <li><a href="kit-ia.html">Kit IA</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Summer School Robotic</h1>
+            <p class="hero-subtitle">Formation initiation robotique, programmation et intelligence artificielle</p>
+            <div class="hero-meta">
+                <span class="badge">2 jours</span>
+                <span class="badge">8-18 ans</span>
+                <span class="badge">2 groupes</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <h2>Vue d'ensemble</h2>
+            <p class="lead">La <strong>Summer School Robotic</strong> est une formation d'initiation de 2 jours destinée aux enfants et adolescents de 8 à 18 ans. L'objectif est de démystifier la robotique, la programmation et l'intelligence artificielle à travers des activités concrètes, ludiques et contextualisées.</p>
+        </section>
+
+        <section class="section">
+            <h2>Objectifs pédagogiques</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Compétences techniques</h3>
+                    <ul>
+                        <li>Comprendre les bases de la programmation (séquences, conditions, boucles)</li>
+                        <li>Manipuler un robot programmable (mBot)</li>
+                        <li>Découvrir la logique algorithmique sans écran (code en bois)</li>
+                        <li>Initiation aux concepts de l'intelligence artificielle</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Compétences transversales</h3>
+                    <ul>
+                        <li>Travail en équipe et collaboration</li>
+                        <li>Résolution de problèmes (debugging)</li>
+                        <li>Créativité et conception de projets</li>
+                        <li>Communication et présentation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Public cible</h2>
+            <div class="grid-2">
+                <div class="card age-card">
+                    <div class="age-badge junior">8-13 ans</div>
+                    <h3>Groupe Junior</h3>
+                    <p>Approche sensorielle et narrative. Les activités sont conçues comme des aventures où le robot est un personnage. L'accent est mis sur la découverte, l'expérimentation et le plaisir.</p>
+                    <ul class="compact">
+                        <li>Apprentissage par le jeu et l'histoire</li>
+                        <li>Programmation visuelle (Scratch)</li>
+                        <li>Activités guidées avec beaucoup d'accompagnement</li>
+                    </ul>
+                </div>
+                <div class="card age-card">
+                    <div class="age-badge senior">13-18 ans</div>
+                    <h3>Groupe Senior</h3>
+                    <p>Approche par projet et défis. Les activités sont des missions techniques avec des contraintes réelles. L'accent est mis sur l'autonomie, la logique et la création.</p>
+                    <ul class="compact">
+                        <li>Programmation plus avancée (Arduino/Scratch)</li>
+                        <li>Conception de défis pour les plus jeunes</li>
+                        <li>Projets en autonomie avec encadrement ponctuel</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Les trois piliers</h2>
+            <div class="grid-3">
+                <div class="card pillar">
+                    <div class="pillar-icon">🤖</div>
+                    <h3>mBot</h3>
+                    <p>Robot programmable équipé de capteurs (ultrason, suivi de ligne, lumière). Programmable via Scratch ou Arduino.</p>
+                    <a href="activites.html#mbot" class="btn-outline">Voir les activités →</a>
+                </div>
+                <div class="card pillar">
+                    <div class="pillar-icon">🪵</div>
+                    <h3>Code en bois</h3>
+                    <p>Blocs physiques représentant des instructions de programmation. Apprentissage de la logique algorithmique sans écran.</p>
+                    <a href="activites.html#code-bois" class="btn-outline">Voir les activités →</a>
+                </div>
+                <div class="card pillar">
+                    <div class="pillar-icon">🧠</div>
+                    <h3>Kit Data Science / IA</h3>
+                    <p>Module découverte sur l'intelligence artificielle. Contenu à définir selon le matériel reçu.</p>
+                    <a href="kit-ia.html" class="btn-outline">Voir les propositions →</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Format et livrables</h2>
+            <div class="highlight-box">
+                <p><strong>Deux sites web distincts</strong> seront produits pour accompagner la formation :</p>
+                <ul>
+                    <li><strong>Site professionnel</strong> (ce document) : référence pour les formateurs et le pilotage</li>
+                    <li><strong>Site enfants</strong> : interface ludique avec les histoires, les défis et les fiches par activité</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Summer School Robotic — Proposition d'activités 2026</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
